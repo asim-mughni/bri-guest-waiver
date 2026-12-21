@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRI guest waiver</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f2,#141312);--card:light-dark(#fff,#1e1d1b);--ink:light-dark(#1b1a18,#ecebe8);--mute:light-dark(#5d5a55,#a29f99);--line:light-dark(#dcd9d3,#36332f);--char:#2f2d29;--red:#ba1b20;--eci:#f26b1d;--ok:light-dark(#1f6b3b,#63c488);--warn:light-dark(#fff3d9,#2e2612)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:600;line-height:1.1;margin:0 0 .4em}
+h2{font-size:clamp(26px,5vw,34px)}h3{font-size:20px}
+button{font:600 16px Inter,sans-serif;min-height:48px;padding:0 18px;border-radius:10px;border:2px solid var(--char);background:var(--char);color:#fff;cursor:pointer}
+:root[data-theme=dark] button{border-color:#5a564f}
+button.red{background:var(--red);border-color:var(--red)}button.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+input,select,textarea{font:16px Inter,sans-serif;min-height:46px;width:100%;padding:9px 11px;border:1.5px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink)}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+.note{font-size:13px;color:var(--mute)}
+.wrap{max-width:760px;margin:0 auto;padding-inline:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--char);color:#f3f1ec;border-bottom:4px solid var(--red)}
+header .wrap{display:flex;gap:14px;align-items:center;padding-block:14px}
+header img{width:64px;height:64px;flex:none;background:#fff;border-radius:50%;object-fit:cover}
+header b{font-family:Oswald,sans-serif;font-size:24px;display:block;line-height:1.1}
+header small{color:#cfccc5;font-size:13px}
+.pilot{background:var(--warn);text-align:center;font-size:13px;font-weight:600;padding:6px 12px}
+.prog{display:flex;gap:4px;margin:16px 0 6px}
+.prog i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.prog i.on{background:var(--red)}
+.steplbl{font-size:13px;color:var(--mute);margin-bottom:10px}
+</style>
+<header><div class="wrap"><img src="logo.png" alt="Bayou Rifles, Houston, est. 1936"><div><b>Bayou Rifles, Inc.</b><small id="h-sub">Guest waiver</small></div></div></header>
+
+<style>
+main{padding-block:8px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,4vw,26px);margin-top:10px}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0 12px}
+.sec{border:1px solid var(--line);border-radius:12px;padding:16px;margin:14px 0;background:var(--card)}
+.sec.eci{border:3px solid var(--eci);background:light-dark(#fff7f1,#2a1d14)}
+.sec h3{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sec .src{font:500 12.5px Inter,sans-serif;color:var(--mute)}
+.sec .lead{margin:6px 0 10px}
+.sec h4{font:600 15px Inter,sans-serif;margin:12px 0 4px}
+.sec ul{margin:0;padding-left:20px}.sec li{margin:5px 0}
+.flag{display:inline-block;width:40px;height:18px;border-radius:4px;background:var(--eci);position:relative;flex:none;margin-right:16px}
+.flag::after{content:"";position:absolute;right:-14px;top:6px;width:16px;height:6px;background:var(--eci);border-radius:2px}
+.chk{display:flex;gap:12px;align-items:flex-start;font-weight:600;margin:14px 0 0;padding:12px;border-radius:10px;background:light-dark(#f3f1ec,#262420)}
+.chk input{width:24px;height:24px;min-height:0;flex:none;margin:0;accent-color:var(--red)}
+.chk.done{background:light-dark(#e6f3ea,#14301f)}
+.init{display:flex;gap:12px;align-items:center;margin-top:14px}
+.init input{max-width:120px;text-transform:uppercase;text-align:center;font-weight:700}
+.nav{display:flex;gap:10px;margin-top:22px}.nav button{flex:1}
+.msg{padding:11px 13px;border-radius:9px;margin-top:12px;font-size:14.5px}
+.msg.bad{background:light-dark(#fde8e8,#3a1415);color:light-dark(#8f1418,#ff9c9f)}
+.msg.warn{background:var(--warn)}
+.msg.good{background:light-dark(#e6f3ea,#14301f);color:var(--ok)}
+.reader{border:1px solid var(--line);border-radius:10px;padding:14px;max-height:380px;overflow-y:auto;background:light-dark(#faf9f6,#181715)}
+.reader p{margin:0 0 12px}
+.neg{font-weight:700;text-transform:uppercase}
+.q{margin:16px 0}.q b{display:block;margin-bottom:6px}
+.q label{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:15px;margin:6px 0;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer}
+.q input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px;accent-color:var(--red)}
+.q label.right{border-color:var(--ok);border-width:2px}.q label.wrong{border-color:var(--red);border-width:2px}
+.q.ok label:not(.right){opacity:.55}.qm{font-size:14px;font-weight:600;margin-top:4px}.qm.good{color:var(--ok)}.qm.badm{color:var(--red)}
+.dob{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1.1fr);gap:8px}
+.yn{margin-top:16px;padding:14px;border-radius:10px;border:2px solid var(--line)}
+.ynb{display:flex;gap:10px;margin-top:10px}
+.ynb label{flex:1;display:flex;gap:8px;align-items:center;justify-content:center;margin:0;min-height:48px;border:2px solid var(--line);border-radius:10px;font-size:16px;cursor:pointer}
+.ynb input{width:20px;height:20px;min-height:0;accent-color:var(--red)}
+.ynb label.on{border-color:var(--ok)}.ynb label.on.no{border-color:var(--red)}
+@media(max-width:420px){.nav{flex-direction:column-reverse}.card{padding:14px}.sec{padding:13px}}
+canvas#sig{width:100%;height:180px;border:2px dashed var(--line);border-radius:10px;background:#fff;touch-action:none;display:block}
+.done{text-align:center}
+.done .ic{width:72px;height:72px;border-radius:50%;background:var(--ok);display:grid;place-items:center;margin:6px auto 12px}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:14.5px;text-align:left;margin:14px 0}
+.kv dt{color:var(--mute)}.kv dd{margin:0;overflow-wrap:anywhere}
+.doc{background:#fff;color:#1b1a18;border:1px solid #dcd9d3;border-radius:8px;padding:clamp(14px,4vw,30px);font-size:13.5px;margin-top:18px;text-align:left}
+.doc .top{display:flex;gap:12px;align-items:center;border-bottom:3px solid #ba1b20;padding-bottom:10px;margin-bottom:10px}
+.doc .top img{width:56px;height:56px;object-fit:cover;border-radius:50%}
+.doc h4{font-family:Oswald,sans-serif;font-size:19px;margin:0}
+.doc h5{font:700 14px Inter,sans-serif;margin:14px 0 4px}
+.doc ul{margin:0;padding-left:18px}
+.doc .cert{background:#f4f2ee;border:1px solid #dcd9d3;padding:10px;font-size:12px;overflow-wrap:anywhere}
+.doc .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:6px 16px}
+.doc .grid span{color:#5d5a55}
+.doc .sig img{max-height:90px;display:block;border-bottom:1px solid #1b1a18}
+</style>
+<div class="pilot">PILOT – for testing. Not yet approved by the BRI Board.</div>
+<main id="v-waiver"><div class="wrap">
+ <div class="prog" id="prog"></div>
+ <div class="steplbl" id="steplbl"></div>
+ <div id="stage"><div class="card"><p>Loading the waiver…</p></div></div>
+</div></main>
+
+<style>
+footer{padding:20px 16px 34px;text-align:center;font-size:13px;color:var(--mute)}
+footer a{color:inherit}
+</style>
+<footer><span id="f-ver"></span></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const longDate=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric',year:'numeric'})};
+const rid=n=>{const a='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';let s='';crypto.getRandomValues(new Uint8Array(n)).forEach(x=>s+=a[x%a.length]);return s};
+/* Content text comes from waiver-content.json, written by the club. It may hold <b> and <span class="neg"> only. */
+const rich=s=>esc(s).replace(/&lt;(\/?)b&gt;/g,'<$1b>').replace(/&lt;span class=&quot;neg&quot;&gt;/g,'<span class="neg">').replace(/&lt;\/span&gt;/g,'</span>');
+
+let C=null,S=null;
+const STEPS=['Sponsor','Safety rules','ECI check','Release','Your details','Sign','Done'];
+const blank=()=>({step:0,f:{date:today()},read:{},quiz:{},qMarks:{},seen:[],qset:null,scrolled:false,sig:null,doc:null});
+
+/* ---------- link parameters: ?range=&member=&sponsor= (BRI-hosted) or #juliff / #addicks (prototype) ---------- */
+function linkPrefill(){return PF}
+
+/* ---------- views ---------- */
+function route(){render()}
+
+/* ---------- waiver ---------- */
+function render(){
+ if(!C||!S)return;
+ $('prog').innerHTML=STEPS.map((_,i)=>`<i class="${i<=S.step?'on':''}"></i>`).join('');
+ $('steplbl').textContent=`Step ${Math.min(S.step+1,STEPS.length)} of ${STEPS.length} · ${STEPS[S.step]}`;
+ $('stage').innerHTML=[s0,s1,s2,s3,s4,s5,s6][S.step]();
+ wire();
+}
+const F=(id,l,t='text',x='')=>`<div><label for="f-${id}">${l}</label><input id="f-${id}" type="${t}" value="${esc(S.f[id]??'')}" ${x}></div>`;
+function s0(){
+ return `<div class="card"><h2>${esc(C.welcome.title)}</h2><p>${rich(C.welcome.intro)}</p>
+ <div class="row2">${F('sponsor','Sponsoring member’s name','text','autocomplete="off"')}${F('member','Sponsor’s member number (optional)','text','inputmode="numeric" autocomplete="off"')}</div>
+ <div class="row2"><div><label for="f-range">Range you are visiting</label><select id="f-range"><option value="">Choose a range</option>${Object.keys(C.ranges).map(r=>`<option ${S.f.range===r?'selected':''}>${esc(r)}</option>`).join('')}</select></div>
+ <div><label>Visit date</label><input value="${esc(longDate(S.f.date))}" readonly></div></div>
+ <div class="msg warn">${rich(C.welcome.bring)}</div>
+ <div id="err"></div><div class="nav"><button class="red" id="next">Start</button></div></div>`;
+}
+const secHTML=(s,withChk)=>`<div class="sec ${s.highlight?'eci':''}"><h3>${s.highlight?'<span class="flag" aria-hidden="true"></span>':''}${esc(s.title)}</h3><div class="src">Source: ${esc(s.source)}</div>${s.lead?`<p class="lead">${rich(s.lead)}</p>`:''}
+ ${s.groups.map(g=>`${g.title?`<h4>${esc(g.title)}</h4>`:''}<ul>${g.items.map(i=>`<li>${rich(i)}</li>`).join('')}</ul>`).join('')}
+ ${withChk?`<label class="chk ${S.read[s.id]?'done':''}"><input type="checkbox" data-read="${esc(s.id)}" ${S.read[s.id]?'checked':''}>I have read and will follow "${esc(s.title)}".</label>`:''}</div>`;
+function allSections(){const r=C.ranges[S.f.range];return[...C.sections,...(r?[{id:'range',title:r.title,source:r.source,groups:r.groups}]:[])]}
+function s1(){
+ return `<h2>Safety rules</h2><p>Read each section and check it off. The <b>ECI section</b> is outlined in orange: Empty Chamber Indicators are required in every firearm that isn't being shot.</p>
+ ${allSections().map(s=>secHTML(s,true)).join('')}
+ <p class="note">The full ${esc(C.club.rulesDocument)} are at <a href="${esc(C.club.rulesLink)}" target="_blank" rel="noopener">bayourifles.org</a>.</p>
+ <div class="card"><label class="chk ${S.f.a0?'done':''}"><input type="checkbox" id="f-a0" ${S.f.a0?'checked':''}>${esc(C.attestations.rules)}</label>
+ <div class="init"><label for="f-i0" style="margin:0">Your initials</label><input id="f-i0" maxlength="4" value="${esc(S.f.i0||'')}"></div>
+ <div id="err"></div><div class="nav"><button class="alt" id="back">Back</button><button class="red" id="next">Continue</button></div></div>`;
+}
+function drawQuiz(){
+ const n=C.settings.quizQuestions||0,pool=C.quizPool.map((q,i)=>({q,i})).filter(o=>!o.q.range||o.q.range===S.f.range);
+ const now=(S.qset||[]).map(o=>o.i),fresh=shuffle(pool.filter(o=>!S.seen.includes(o.i))),rest=shuffle(pool.filter(o=>S.seen.includes(o.i)&&!now.includes(o.i)));
+ const pick=[...fresh,...rest].slice(0,n);if(fresh.length<n)S.seen=[];pick.forEach(o=>S.seen.push(o.i));
+ S.qset=pick.map(o=>({i:o.i,order:shuffle(o.q.options.map((_,j)=>j))}));S.quiz={};S.qMarks={};S.qTries=0;S.qMsg='';S.qMsgOk=false;
+}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const r=crypto.getRandomValues(new Uint32Array(1))[0]%(i+1);[a[i],a[r]]=[a[r],a[i]]}return a}
+function s2(){
+ if(!(C.settings.quizQuestions>0))return `<div class="card"><p>No safety check is set.</p><div class="nav"><button class="alt" id="back">Back</button><button class="red" id="next">Continue</button></div></div>`;
+ if(!S.qset)drawQuiz();
+ const M=S.qMarks||{};
+ return `<div class="card"><h2>ECI and safety check</h2><p>Answer all ${S.qset.length} questions correctly to continue. They come from the rules you just read.</p>
+ ${S.qset.map((o,k)=>{const q=C.quizPool[o.i];return `<div class="q ${M[k]===true?'ok':M[k]===false?'bad':''}"><b>${k+1}. ${esc(q.q)}</b>${o.order.map(j=>{const pick=S.quiz[k]===j;return `<label class="${pick&&M[k]===true?'right':pick&&M[k]===false?'wrong':''}"><input type="radio" name="q${k}" data-q="${k}" value="${j}" ${pick?'checked':''} ${M[k]===true?'disabled':''}>${esc(q.options[j])}</label>`}).join('')}${M[k]===true?'<div class="qm good">Correct</div>':M[k]===false?'<div class="qm badm">Not right. Choose another answer.</div>':''}</div>`}).join('')}
+ <div id="err">${S.qMsg?`<div class="msg ${S.qMsgOk?'warn':'bad'}">${esc(S.qMsg)}</div>`:''}</div>
+ <div class="nav"><button class="alt" id="back">Back to rules</button><button class="red" id="next">Check answers</button></div>
+ <p style="text-align:center;margin:14px 0 0"><button class="alt" id="newq" style="min-height:40px;font-size:14px">Get different questions</button></p></div>`;
+}
+function s3(){
+ return `<div class="card"><h2>${esc(C.release.title)}</h2><p class="note">${esc(C.release.note)} Scroll to the end to continue.</p>
+ <div class="reader" id="reader">${C.release.paragraphs.map(p=>`<p>${rich(p)}</p>`).join('')}</div>
+ <label class="chk ${S.f.a1?'done':''}"><input type="checkbox" id="f-a1" ${S.f.a1?'checked':''} ${S.scrolled?'':'disabled'}>I have read the release, including the release of claims caused by negligence, and I agree to it.</label>
+ <div class="init"><label for="f-i1" style="margin:0">Your initials</label><input id="f-i1" maxlength="4" value="${esc(S.f.i1||'')}" ${S.scrolled?'':'disabled'}></div>
+ <div id="err"></div><div class="nav"><button class="alt" id="back">Back</button><button class="red" id="next">Continue</button></div></div>`;
+}
+function age(dob){if(!dob)return null;const [y,m,d]=dob.split('-').map(Number);const t=new Date();let a=t.getFullYear()-y;if(t.getMonth()+1<m||(t.getMonth()+1===m&&t.getDate()<d))a--;return a}
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function dobHTML(){
+ const [y,m,d]=(S.f.dob||'--').split('-'),cy=new Date().getFullYear();
+ const opt=(v,l,sel)=>`<option value="${v}" ${sel?'selected':''}>${l}</option>`;
+ return `<label id="dob-l">Date of birth</label><div class="dob" role="group" aria-labelledby="dob-l">
+ <select id="dob-m" aria-label="Month">${opt('','Month',!m)}${MONTHS.map((n,i)=>opt(pad(i+1),n,m===pad(i+1))).join('')}</select>
+ <select id="dob-d" aria-label="Day">${opt('','Day',!d)}${Array.from({length:31},(_,i)=>opt(pad(i+1),i+1,d===pad(i+1))).join('')}</select>
+ <input id="dob-y" aria-label="Year" inputmode="numeric" maxlength="4" placeholder="Year" value="${esc(y||'')}" autocomplete="bday-year"></div>`;
+}
+function readDob(){const m=$('dob-m')?.value,d=$('dob-d')?.value,y=($('dob-y')?.value||'').trim();
+ if(!$('dob-m'))return;
+ if(m&&d&&/^\d{4}$/.test(y)){const dt=new Date(+y,+m-1,+d);S.f.dob=dt.getMonth()===+m-1?`${y}-${m}-${d}`:'bad'}else S.f.dob=(m||d||y)?`${y}-${m}-${d}`:''}
+function dobOK(){return /^\d{4}-\d{2}-\d{2}$/.test(S.f.dob||'')}
+function s4(){
+ const a=dobOK()?age(S.f.dob):null,minor=a!==null&&a<C.settings.guardianOnSiteUnder;
+ return `<div class="card"><h2>Your details</h2>
+ <div class="row2">${F('first','First name','text','autocomplete="given-name"')}${F('last','Last name','text','autocomplete="family-name"')}</div>
+ ${dobHTML()}
+ <div class="row2">${F('phone','Mobile phone','tel','autocomplete="tel"')}${F('email','Email','email','autocomplete="email"')}</div>
+ <p class="note">Give a mobile phone or an email, or both.</p>
+ ${F('addr','Mailing address (optional)','text','autocomplete="street-address"')}
+ ${F('idNum','Driver license number (optional)','text','autocomplete="off"')}
+ <div class="row2">${F('ec','Emergency contact name (optional)')}${F('ecp','Emergency contact phone (optional)','tel')}</div>
+ ${S.f.range==='Juliff'?`<div><label for="f-lr">Will you shoot at 600 or 1000 yards today?</label><select id="f-lr">${['No','Yes'].map(o=>`<option ${S.f.lr===o?'selected':''}>${o}</option>`).join('')}</select></div>${S.f.lr==='Yes'?'<div class="msg warn">Show your qualification to the RSO: a BRI match at that distance in the last 2 years, or a current NRA or CMP high power classification. Without one, you may shoot only your member\'s verified rifle, one guest at a time, with the member supervising and not shooting.</div>':''}`:''}
+ ${minor?`<div class="msg warn">You are ${a}. A parent or legal guardian must complete this section, sign on the next screen and stay on site.</div>
+ <div class="row2">${F('gname','Parent or guardian full name')}${F('grel','Relationship')}</div>${F('gphone','Parent or guardian phone','tel')}`:''}
+ <label class="chk ${S.f.a3?'done':''}"><input type="checkbox" id="f-a3" ${S.f.a3?'checked':''}>${esc(C.attestations.eligibility)}</label>
+ <div class="yn"><b>${esc(C.attestations.briefingQuestion)}</b>
+ <div class="ynb"><label class="${S.f.briefed==='yes'?'on':''}"><input type="radio" name="briefed" value="yes" ${S.f.briefed==='yes'?'checked':''}>Yes</label><label class="${S.f.briefed==='no'?'on no':''}"><input type="radio" name="briefed" value="no" ${S.f.briefed==='no'?'checked':''}>No</label></div>
+ ${S.f.briefed==='no'?`<div class="msg bad">${esc(C.attestations.briefingNo)}</div>`:''}</div>
+ <div id="err"></div><div class="nav"><button class="alt" id="back">Back</button><button class="red" id="next" ${S.f.briefed==='no'?'disabled':''}>Continue</button></div></div>`;
+}
+function s5(){
+ const minor=age(S.f.dob)<C.settings.guardianOnSiteUnder;
+ return `<div class="card"><h2>Sign</h2>
+ <p>${minor?`I, the parent or legal guardian of ${esc(S.f.first)} ${esc(S.f.last)}, agree to the safety rules, the ECI requirements, the release and the indemnity, for myself and on the minor's behalf.`:`I, ${esc(S.f.first)} ${esc(S.f.last)}, agree to the safety rules, the ECI requirements, the release and the indemnity.`}</p>
+ <label class="chk ${S.f.a4?'done':''}"><input type="checkbox" id="f-a4" ${S.f.a4?'checked':''}><span><b>Electronic signature consent.</b> <span style="font-weight:400">${esc(C.esignConsent)}</span></span></label>
+ ${F('typed',minor?'Parent or guardian: type your full name':'Type your full legal name','text','autocomplete="name"')}
+ <label>${minor?'Parent or guardian signature':'Signature'}</label>
+ <canvas id="sig" aria-label="Signature pad. Draw your signature with your finger or mouse."></canvas>
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px"><span class="note">Sign with your finger</span><button class="alt" id="clear" style="min-height:38px">Clear</button></div>
+ <div id="err"></div><div class="nav"><button class="alt" id="back">Back</button><button class="red" id="next">Sign and submit</button></div></div>`;
+}
+function s6(){
+ const w=S.doc;
+ return `<div class="card done"><div class="ic"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <h2>You're signed in, ${esc(w.first)}</h2>
+ <p>Show this screen and your photo ID to the RSO on duty before you shoot. Your member provides your ECIs. Stay with your member at all times.</p>
+ <dl class="kv"><dt>Document</dt><dd>${esc(w.id)}</dd><dt>Signed</dt><dd>${esc(new Date(w.signedAt).toLocaleString())}</dd><dt>Sponsor</dt><dd>${esc(w.sponsor)}${w.member?` (#${esc(w.member)})`:''} · ${esc(w.range)}</dd><dt>Copies</dt><dd>Emailed to the Chief RSO${w.email?' and to you':''}</dd></dl>
+ <div class="msg good">Your signed waiver was saved and emailed to the club.</div>
+ ${docHTML(w)}
+ <div class="nav"><button class="alt" id="again">Next guest: start a new waiver</button></div></div>`;
+}
+function docHTML(w){
+ return `<div class="doc"><div class="top"><img src="logo.png" alt=""><div><h4>${esc(C.club.name)} · Guest waiver</h4><div>Safety rules and ECI requirements, release of liability, assumption of risk and indemnity</div></div></div>
+ <div class="cert"><b>Certificate of electronic signature</b><br>Document ID ${esc(w.id)} · Wording version ${esc(w.version)}<br>Signed ${esc(new Date(w.signedAt).toString())}<br>Device ${esc(w.ua)}<br>SHA-256 ${esc(w.hash)}</div>
+ <h5>Guest</h5><div class="grid">
+ <div><span>Name</span><br>${esc(w.first)} ${esc(w.last)}</div><div><span>Date of birth</span><br>${esc(w.dob)}</div><div><span>Mobile</span><br>${esc(w.phone||'—')}</div><div><span>Email</span><br>${esc(w.email||'—')}</div>
+ <div><span>Address</span><br>${esc(w.addr||'—')}</div><div><span>Driver license</span><br>${esc(w.idNum||'—')}</div><div><span>Emergency contact</span><br>${esc([w.ec,w.ecp].filter(Boolean).join(' · ')||'—')}</div>
+ <div><span>Sponsoring member</span><br>${esc(w.sponsor)} ${w.member?` (#${esc(w.member)})`:''}</div><div><span>Range and date</span><br>${esc(w.range)} · ${esc(w.date)}</div>${w.range==='Juliff'?`<div><span>600/1000 yards</span><br>${esc(w.lr)}</div>`:''}
+ ${w.guardian?`<div><span>Parent or guardian</span><br>${esc(w.guardian.name)} (${esc(w.guardian.rel)}) · ${esc(w.guardian.phone)}</div>`:''}</div>
+ <h5>Acknowledged</h5><ul><li>Safety rules sections read: ${esc(w.sectionsRead.join('; '))}. Initialed <b>${esc(w.i0)}</b>.</li><li>Sponsoring member gave the Guest Safety Briefing: yes.</li><li>ECI and safety check: ${w.quizCount} of ${w.quizCount} answered correctly.</li><li>Release read to the end. Initialed <b>${esc(w.i1)}</b>.</li><li>Eligibility and sobriety affirmed. Electronic signature consent given.</li></ul>
+ <h5>Release</h5>${C.release.paragraphs.map(p=>`<p>${rich(p)}</p>`).join('')}
+ <h5>Signature</h5><div class="sig">${w.sig?`<img src="${esc(w.sig)}" alt="Signature">`:''}</div><p>${esc(w.typed)} · ${w.guardian?'parent or guardian':'guest'}</p>
+ <p class="note" style="color:#5d5a55">The full text of the safety rules signed is wording version ${esc(w.version)}, kept by BRI.</p></div>`;
+}
+const err=t=>{$('err').innerHTML=`<div class="msg bad">${esc(t)}</div>`;$('err').scrollIntoView({block:'center'})};
+const val=id=>($('f-'+id)?.value??'').trim();
+function save(ids){ids.forEach(k=>{if($('f-'+k))S.f[k]=val(k)})}
+function go(n){S.step=n;render();scrollTo(0,0)}
+function wire(){
+ const nx=$('next'),bk=$('back');
+ if(bk)bk.onclick=()=>{if(S.step===4){save(D4);readDob()}go(S.step-1)};
+ if(S.step===0)nx.onclick=()=>{save(['sponsor','member','range']);
+  if(!S.f.sponsor||!S.f.range)return err('Enter your sponsoring member’s name and choose a range.');
+  if(S.f.member&&!/^\d{3,12}$/.test(S.f.member))return err('The member number should be digits only, or leave it blank.');go(1)};
+ if(S.step===1){
+  document.querySelectorAll('[data-read]').forEach(c=>c.onchange=()=>{S.read[c.dataset.read]=c.checked;c.parentElement.classList.toggle('done',c.checked)});
+  $('f-a0').onchange=e=>{S.f.a0=e.target.checked;e.target.parentElement.classList.toggle('done',e.target.checked)};
+  nx.onclick=()=>{S.f.i0=val('i0');const miss=allSections().filter(s=>!S.read[s.id]);
+   if(miss.length)return err('Check off every section. Still to read: '+miss.map(s=>s.title).join(', ')+'.');
+   if(!S.f.a0||S.f.i0.length<2)return err('Check the statement and enter your initials.');go(2)}}
+ if(S.step===2){
+  document.querySelectorAll('[data-q]').forEach(r=>r.onchange=()=>{const k=r.dataset.q;S.quiz[k]=+r.value;if(S.qMarks[k]===false){delete S.qMarks[k];const box=r.closest('.q');box.classList.remove('bad');box.querySelectorAll('label').forEach(l=>l.classList.remove('wrong'));box.querySelector('.qm')?.remove()}});
+  if($('newq'))$('newq').onclick=()=>{drawQuiz();S.qMsg='Here are different questions.';S.qMsgOk=true;render()};
+  nx.onclick=()=>{if(!(C.settings.quizQuestions>0))return go(3);
+   if(S.qset.some((_,k)=>S.quiz[k]===undefined))return err('Answer every question.');
+   let wrong=0;S.qset.forEach((o,k)=>{const ok=S.quiz[k]===C.quizPool[o.i].answer;S.qMarks[k]=ok;if(!ok)wrong++});
+   if(!wrong){S.quizPassed=S.qset.length;return go(3)}
+   S.qTries=(S.qTries||0)+1;
+   if(S.qTries>=2){drawQuiz();S.qMsg='That was the second try on this set, so here are new questions. Use "Back to rules" to review if you need to.';S.qMsgOk=true}
+   else{S.qMsg=`${wrong} answer${wrong>1?'s are':' is'} not right. Change the answer${wrong>1?'s':''} marked in red and check again.`;S.qMsgOk=false}
+   render();$('err').scrollIntoView({block:'center'})}}
+ if(S.step===3){const rd=$('reader');const chk=()=>{if(!S.scrolled&&rd.scrollTop+rd.clientHeight>=rd.scrollHeight-10){S.scrolled=true;$('f-a1').disabled=false;$('f-i1').disabled=false}};rd.onscroll=chk;chk();
+  $('f-a1').onchange=e=>{S.f.a1=e.target.checked;e.target.parentElement.classList.toggle('done',e.target.checked)};
+  nx.onclick=()=>{S.f.i1=val('i1');if(!S.f.a1||S.f.i1.length<2)return err(S.scrolled?'Check the statement and enter your initials.':'Scroll to the end of the release first.');go(4)}}
+ if(S.step===4){
+  let pend=0;const re=()=>{if(pend)return;pend=setTimeout(()=>{pend=0;const minorBefore=!!$('f-gname');save(D4);readDob();const a=dobOK()?age(S.f.dob):null,minorNow=a!==null&&a<C.settings.guardianOnSiteUnder;if(minorNow!==minorBefore)render()},0)};
+  ['dob-m','dob-d','dob-y'].forEach(id=>$(id).addEventListener('change',()=>{readDob();re()}));
+  $('dob-y').addEventListener('input',e=>{if(/^\d{4}$/.test(e.target.value)){readDob();re()}});
+  if($('f-lr'))$('f-lr').onchange=()=>setTimeout(()=>{save(D4);readDob();render()},0);
+  $('f-a3').onchange=e=>{S.f.a3=e.target.checked;e.target.parentElement.classList.toggle('done',e.target.checked)};
+  document.querySelectorAll('[name=briefed]').forEach(r=>r.onchange=()=>{S.f.briefed=r.value;save(D4);readDob();render()});
+  nx.onclick=()=>{save(D4);readDob();const f=S.f,e=[];
+   if(!f.first||!f.last)e.push('Enter your first and last name.');
+   if(!dobOK())e.push('Choose your month and day of birth and type the 4-digit year.');
+   const a=dobOK()?age(f.dob):null;
+   if(a!==null&&(a<0||a>110))e.push('Check the year of birth.');
+   if(!f.phone&&!f.email)e.push('Enter a mobile phone or an email.');
+   if(f.email&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email))e.push('Enter a valid email.');
+   if(f.phone&&f.phone.replace(/\D/g,'').length<10)e.push('Enter a 10-digit mobile phone number.');
+   if(a!==null&&a<C.settings.minimumGuestAge)e.push(`Guests must be at least ${C.settings.minimumGuestAge} years old.`);
+   if(a!==null&&a<C.settings.guardianOnSiteUnder&&(!f.gname||!f.grel||!f.gphone))e.push('Complete the parent or guardian section.');
+   if(!f.a3)e.push('Check the eligibility statement.');
+   if(f.briefed!=='yes')e.push(f.briefed==='no'?C.attestations.briefingNo:'Answer whether your member has briefed you.');
+   if(e.length)return err([...new Set(e)].join(' '));go(5)}}
+ if(S.step===5){sigPad();$('clear').onclick=()=>{S.sig=null;sigPad()};$('f-a4').onchange=e=>{S.f.a4=e.target.checked};nx.onclick=submit}
+ if(S.step===6)$('again').onclick=()=>{const keep={sponsor:S.f.sponsor,member:S.f.member,range:S.f.range};S=blank();Object.assign(S.f,keep);go(0)};
+}
+const D4=['first','last','phone','email','addr','idNum','ec','ecp','gname','grel','gphone','lr'];
+function sigPad(){
+ const cv=$('sig'),r=cv.getBoundingClientRect(),dpr=devicePixelRatio||1;cv.width=r.width*dpr;cv.height=r.height*dpr;
+ const x=cv.getContext('2d');x.scale(dpr,dpr);x.lineWidth=2.5;x.lineCap='round';x.lineJoin='round';x.strokeStyle='#1b1a18';x.fillStyle='#fff';x.fillRect(0,0,r.width,r.height);
+ if(S.sig){const im=new Image();im.onload=()=>x.drawImage(im,0,0,r.width,r.height);im.src=S.sig}
+ let down=false,n=0;const p=e=>{const b=cv.getBoundingClientRect();return[e.clientX-b.left,e.clientY-b.top]};
+ const keep=()=>{if(n>8)S.sig=cv.toDataURL('image/png')};
+ cv.onpointerdown=e=>{e.preventDefault();down=true;try{cv.setPointerCapture(e.pointerId)}catch(_){}const[a,b]=p(e);x.beginPath();x.moveTo(a,b)};
+ cv.onpointermove=e=>{if(!down)return;e.preventDefault();const[a,b]=p(e);x.lineTo(a,b);x.stroke();if(++n%10===0)keep()};
+ cv.onpointerup=cv.onpointercancel=cv.onpointerleave=()=>{if(down){down=false;keep()}};
+}
+async function sha(s){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){return'(computed by the server)'}}
+async function submit(){
+ S.f.typed=val('typed');const f=S.f;
+ if(!f.a4)return err('Check the electronic signature consent.');
+ if(f.typed.length<3)return err('Type your full name.');
+ if(!S.sig)return err('Sign in the box.');
+ const minor=age(f.dob)<C.settings.guardianOnSiteUnder,duty=C.settings.rsoOnDutyEmail[f.range];
+ const w={id:rid(20),version:C.version,signedAt:Date.now(),ua:navigator.userAgent.slice(0,90),first:f.first,last:f.last,dob:f.dob,phone:f.phone,email:f.email,addr:f.addr,idNum:f.idNum,ec:f.ec,ecp:f.ecp,briefedByMember:f.briefed==='yes',
+  sponsor:f.sponsor,member:f.member,range:f.range,date:f.date,lr:f.lr||'No',guardian:minor?{name:f.gname,rel:f.grel,phone:f.gphone}:null,
+  sectionsRead:allSections().map(s=>s.title),quizCount:S.quizPassed||0,quizAsked:(S.qset||[]).map(o=>C.quizPool[o.i].q),i0:f.i0,i1:f.i1,typed:f.typed,sig:S.sig,
+  recipients:[C.settings.chiefRsoEmail,duty||`RSO on duty at ${f.range}`,f.email].filter(Boolean)};
+ w.hash=await sha(JSON.stringify(w));
+ const btn=$('next');btn.disabled=true;btn.textContent='Sending…';
+ const send=async()=>{const r=await fetch(API,{method:'POST',credentials:'omit',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(w)});const j=await r.json();if(!j.ok)throw new Error(j.error||'not saved');return j};
+ try{const r=await send();w.sent='ok';w.hash=r.hash;w.signedAt=Date.parse(r.serverTime)||w.signedAt;w.copies=r.copies}
+ catch(e){btn.disabled=false;btn.textContent='Sign and submit';return err('Your waiver could not be saved: '+(e&&e.message?e.message:'network error')+'. Please try again, or see the RSO on duty.')}
+ S.doc=w;go(6);
+}
+
+/* ---------- boot ---------- */
+const API='https://script.google.com/macros/s/AKfycbzkPichvb1S1aMQWeN15v9UFHjJi7SKpamTozMPHXfIE-o9scvpZMtYqXrGD2jEFc2m/exec';
+const PF=(()=>{const p=new URLSearchParams(location.search),r=(p.get('range')||'').toLowerCase();return{range:r==='juliff'?'Juliff':r==='addicks'?'Addicks':'',member:(p.get('member')||'').replace(/\D/g,'').slice(0,12),sponsor:(p.get('sponsor')||'').slice(0,60)}})();
+const getJSON=u=>fetch(u,{credentials:'omit',cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()});
+const boot=j=>{C=j;$('f-ver').textContent=`${C.club.name} guest waiver · wording ${C.version}`;$('h-sub').textContent=`Guest waiver · ${C.version}`;
+ S=blank();if(PF.range)S.f.range=PF.range;if(PF.member)S.f.member=PF.member;if(PF.sponsor)S.f.sponsor=PF.sponsor;render()};
+Promise.race([getJSON(API+'?format=json'),new Promise((_,no)=>setTimeout(no,8000))])
+ .catch(()=>getJSON('waiver-content.json'))
+ .then(boot)
+ .catch(()=>{$('stage').innerHTML='<div class="card"><p>The waiver could not be loaded. Please check your connection, or see the RSO on duty to sign a paper waiver.</p></div>'});
+}
+</script>
+</body>
+</html>

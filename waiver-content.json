@@ -1,0 +1,311 @@
+{
+  "_howToEdit": "All wording on the BRI guest waiver comes from this file. Edit the text inside quotes only. Keep the commas, brackets and quote marks. Raise 'version' each time the wording changes, so every signed copy shows which wording the guest signed. Items may use <b>bold</b>. The quiz draws 'quizQuestions' questions at random from 'quizPool'. A question with a 'range' only appears for that range. Set 'quizQuestions' to 0 to turn the check off.",
+  "version": "BRI-GW-2027.2",
+  "effective": "January 1, 2027",
+  "club": {
+    "name": "Bayou Rifles, Inc.",
+    "short": "BRI",
+    "website": "https://www.bayourifles.org",
+    "rulesDocument": "BRI Rules & Procedures, effective January 1, 2026",
+    "rulesLink": "https://www.bayourifles.org/docs.ashx?id=1663455"
+  },
+  "settings": {
+    "minimumGuestAge": 12,
+    "guardianOnSiteUnder": 18,
+    "quizQuestions": 4,
+    "chiefRsoEmail": "rso@bayourifles.org",
+    "rsoOnDutyEmail": {
+      "Juliff": "",
+      "Addicks": ""
+    },
+    "submitEndpoint": "",
+    "_submitEndpointNote": "Leave empty in the prototype. When BRI hosts the page, put the web address of the service that stores signed waivers and emails the RSOs here."
+  },
+  "links": {
+    "current": "https://claude.ai/artifact/GqoqCXxG8ohVsN75sE8bZx",
+    "production": "https://script.google.com/macros/s/AKfycbzkPichvb1S1aMQWeN15v9UFHjJi7SKpamTozMPHXfIE-o9scvpZMtYqXrGD2jEFc2m/exec",
+    "_note": "'current' is the claude.ai prototype. 'production' is the live pilot, served by Google Apps Script. Switch it to the hidden bayourifles.org page once that exists."
+  },
+  "welcome": {
+    "title": "Guest waiver",
+    "intro": "Bayou Rifles is a private, members-only club. Every guest signs this waiver before shooting, on every visit. It takes about 5 minutes.",
+    "bring": "Bring photo ID, eye protection and ear protection. Your sponsoring member provides your Empty Chamber Indicators (ECIs). Check in with the RSO on duty before shooting."
+  },
+  "sections": [
+    {
+      "id": "fundamentals",
+      "title": "Firearm safety fundamentals",
+      "source": "BRI Guest Briefing",
+      "groups": [
+        {
+          "title": "Always",
+          "items": [
+            "Treat all firearms as if they are loaded.",
+            "Keep your finger off the trigger until you have the target in your sights.",
+            "Be aware of where the muzzle is pointing, and always point it in a safe direction.",
+            "Know your intended target and what is beyond or behind it."
+          ]
+        },
+        {
+          "title": "Never",
+          "items": [
+            "Point a firearm at anything you are not prepared to kill, destroy or replace.",
+            "Handle any firearm unless you are instructed to do so, or you are shooting."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eci",
+      "title": "Empty Chamber Indicators (ECIs)",
+      "source": "Rules 2.4–2.7 and the Guest Briefing",
+      "highlight": true,
+      "lead": "An ECI is a brightly colored flag placed in the chamber to show a firearm is unloaded. <b>BRI requires an ECI in every firearm that is not being shot.</b>",
+      "groups": [
+        {
+          "title": "",
+          "items": [
+            "Insert an ECI <b>as soon as a firearm is uncased</b> at a hot firing line.",
+            "Before the line goes SAFE: magazines out, cylinders open and empty, an ECI in every chamber.",
+            "Never leave an uncased firearm unattended, or carry it behind other shooters, without a visible ECI.",
+            "Your <b>sponsoring member provides your ECIs</b>. The RSO may have spares.",
+            "If an ECI won't fit (for example, some single-action revolvers), confirm the firearm is clear and keep it cased until the line is hot."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lines",
+      "title": "Hot and safe firing lines",
+      "source": "Rules 2.1–3.5 and the Guest Briefing",
+      "groups": [
+        {
+          "title": "",
+          "items": [
+            "Firearms stay cased and unloaded to and from the line. Case or uncase them only at a <b>HOT</b> line, muzzle downrange.",
+            "Load only when you are ready to fire downrange. Never leave a loaded firearm unattended.",
+            "<b>SAFE line:</b> everyone agrees, all firearms are made safe (magazines out, ECIs in), and the red lights are ON. No one touches a firearm while the line is safe.",
+            "<b>HOT line:</b> no one is downrange, everyone agrees, and the red lights are OFF.",
+            "Eye and ear protection for everyone on or near the line. Never go forward of the line while it is hot.",
+            "Anyone may call <b>CEASE FIRE</b>. Stop at once, make your firearm safe and step back.",
+            "Shoot only approved targets in approved frames. No shooting from the hip and no rapid fire. Every shot must hit the target and berm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guests",
+      "title": "Guest rules",
+      "source": "Rules 1.3, 1.7–1.9, 4.1–4.7 and the Guest Briefing",
+      "groups": [
+        {
+          "title": "You and your sponsor",
+          "items": [
+            "A member may bring no more than 4 guests, and no more than 2 guests may shoot at the same time. If 2 guests are shooting, the member may not shoot. If the member is shooting, only one guest may shoot.",
+            "Stay in the same bay or on the same range as your sponsoring member at all times. Your member supervises you and is responsible for your compliance with BRI rules.",
+            "When an RSO is on duty, check in with the RSO before shooting. Obey every command of the RSO, and of the Match Director during matches.",
+            "A suspended BRI member or an expelled former member may not attend as a guest."
+          ]
+        },
+        {
+          "title": "Conduct",
+          "items": [
+            "No alcohol, intoxicants or illegal substances. No one under the influence of anything, prescription medication included, that affects coordination or judgment may be on BRI property.",
+            "No smoking or vaping on the firing line or the covered concrete areas.",
+            "Gate codes are never shared. When leaving, wait in the driveway for the gate to close.",
+            "You are financially responsible for any damage you cause. Deliberate damage may lead to criminal prosecution.",
+            "Pick up your brass, hulls, targets and trash. The speed limit on BRI property is 10 MPH."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prohibited",
+      "title": "Prohibited at all BRI facilities",
+      "source": "Rules 3.9 and 5.1–5.12",
+      "groups": [
+        {
+          "title": "Never allowed",
+          "items": [
+            "The 50 BMG and cartridges based on it. Any cartridge over 5,200 ft-lb of muzzle energy without a Board variance.",
+            "Fully automatic, fully automatic air and belt-fed firearms. Bump-fire, slide-fire and similar devices. Binary triggers.",
+            "Armor-piercing, tracer and explosive ammunition. Fireworks and exploding targets such as Tannerite.",
+            "Aiming at, firing at or killing animals.",
+            "Open carry, and drawing and firing from a holster.",
+            "Shotgun adapters that fire centerfire or rimfire cartridges. Any NFA item other than a legally owned suppressor or short-barreled rifle with its paperwork available."
+          ]
+        }
+      ]
+    }
+  ],
+  "ranges": {
+    "Juliff": {
+      "title": "Juliff Range rules",
+      "source": "Juliff rules J1–J10",
+      "groups": [
+        {
+          "title": "",
+          "items": [
+            "Shoot only from sunrise to sunset. Firing lines are fixed at the edge of the concrete.",
+            "Case firearms when moving between bays or ranges.",
+            "<b>Pistol bays:</b> pistol and rimfire calibers only, no shotguns. Every shot hits the backstop, never the side walls. Bay 5 steel: at most 3 shooters, listed calibers only.",
+            "<b>100 yards:</b> don't shoot from the red-painted bench zones. <b>Shotgun range:</b> shoot north only, size 7½ shot or smaller.",
+            "<b>600 and 1000 yards:</b> only with a long-range-qualified member, under Rule J8.",
+            "At the electric gate, wait until it fully closes."
+          ]
+        }
+      ]
+    },
+    "Addicks": {
+      "title": "Addicks Range rules",
+      "source": "Addicks rules 1–10 and the RSO SOP",
+      "groups": [
+        {
+          "title": "",
+          "items": [
+            "An RSO must be on duty for Addicks to be open. Check in with the RSO.",
+            "Only rimfire firearms, air guns, black powder firearms, and pistols in approved pistol calibers. Smokeless firearms of any barrel length are allowed in 9mm Luger, 45 ACP or any rimfire.",
+            "<b>No centerfire rifle cartridges of any type. No shotguns and no shotgun shells.</b>",
+            "Fire only at the targets in front of your position. No cross-firing. On Ranges 1 and 4, never angle shots left, north or northwest.",
+            "Range 1 is for .22 rifles and air rifles only. No pistols.",
+            "Reset padlocks to 0000 after unlocking."
+          ]
+        }
+      ]
+    }
+  },
+  "quizPool": [
+    {
+      "q": "When must an ECI go into a firearm?",
+      "options": [
+        "As soon as it is uncased at a hot firing line",
+        "Only when the RSO asks for it",
+        "Only when leaving the range"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "The line has been called SAFE. What can you do with your uncased firearm?",
+      "options": [
+        "Nothing. Do not touch it.",
+        "Unload it and wipe it down",
+        "Case it and carry it to your car"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who provides your Empty Chamber Indicators?",
+      "options": [
+        "My sponsoring member, or the RSO if needed",
+        "I must buy my own before arriving",
+        "No one. Guests don't need ECIs."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Your sponsor brought you and one other guest. Who may shoot at the same time?",
+      "options": [
+        "Both guests, while the member supervises and does not shoot",
+        "All three of you",
+        "Only the member"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Someone calls CEASE FIRE. What do you do?",
+      "options": [
+        "Stop at once, make your firearm safe and step back",
+        "Finish the magazine, then stop",
+        "Keep shooting unless the RSO said it"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where may a firearm be cased or uncased?",
+      "options": [
+        "Only at a firing line that is HOT",
+        "Anywhere in the parking area",
+        "At the bench while the line is SAFE"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What must be done before anyone goes downrange?",
+      "options": [
+        "Everyone agrees, magazines are out, ECIs are in and the red lights are ON",
+        "Shooters call out that they are going",
+        "Nothing, as long as no one is shooting"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Which ammunition is never allowed at BRI?",
+      "options": [
+        "Tracer and armor-piercing",
+        "Lead round nose",
+        "Hollow point"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where must you be while on the range?",
+      "options": [
+        "In the same bay or range as my sponsoring member",
+        "Anywhere, as long as I wear eye and ear protection",
+        "At any open bay"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Which of these is never allowed on BRI property?",
+      "options": [
+        "Being under the influence of anything that affects coordination, including prescription medication",
+        "Drinking water on the firing line",
+        "Wearing a hat"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "At Addicks, which of these is allowed?",
+      "options": [
+        "A .22 rimfire rifle",
+        "A .223 centerfire rifle",
+        "A 12-gauge shotgun"
+      ],
+      "answer": 0,
+      "range": "Addicks"
+    },
+    {
+      "q": "In the Juliff pistol bays, where must every shot land?",
+      "options": [
+        "In the backstop, never the side walls",
+        "Anywhere inside the bay",
+        "On the ground in front of the target"
+      ],
+      "answer": 0,
+      "range": "Juliff"
+    }
+  ],
+  "release": {
+    "title": "Release of liability, assumption of risk and indemnity",
+    "note": "Draft language. It must be reviewed by a Texas attorney before use.",
+    "paragraphs": [
+      "I am the guest of a member of Bayou Rifles, Inc. (\"BRI\"), a private club. I wish to enter BRI property at the Juliff Range or the Addicks Range and take part in shooting and related activities.",
+      "<b>Risks.</b> I understand that shooting is inherently dangerous. It can cause serious injury, permanent hearing or vision loss, lead exposure, death, and damage to property. These can come from my own actions, other people's actions, ricochets, fragments, firearm or ammunition failure, weather, and the condition of the ranges and grounds. I voluntarily assume all of these risks, known and unknown.",
+      "<span class=\"neg\">Release. On behalf of myself, my heirs, executors, administrators and assigns, I release, waive and discharge BRI and its officers, directors, members, range safety officers, volunteers and agents (the \"Released Parties\") from any and all claims, demands, losses and liability for injury, illness, death, or property loss or damage arising out of or related to my presence on BRI property or my participation in any activity. This includes claims caused in whole or in part by the negligence of any Released Party.</span>",
+      "<span class=\"neg\">Indemnity. I agree to indemnify, defend and hold harmless the Released Parties from any claim, cost or expense, including attorney's fees, arising out of my presence or participation, or that of any minor I sign for. This includes claims alleging the negligence of a Released Party.</span>",
+      "<b>Rules.</b> I have read and will follow the BRI Guest Briefing, the Empty Chamber Indicator requirements, and the BRI Rules & Procedures in force on the date of my visit. I will obey every instruction of a Range Safety Officer and of my sponsoring member. An RSO or Board member may stop my activity or remove me from the property at any time.",
+      "<b>Eligibility.</b> I am not prohibited by federal or Texas law from possessing firearms or ammunition. I am not under the influence of alcohol, drugs or any medication that affects my coordination or judgment.",
+      "<b>Medical and damage.</b> I authorize emergency medical treatment for myself, or for any minor I sign for, and I accept its cost. I am responsible for any damage I cause to BRI property.",
+      "<b>General.</b> This agreement is governed by Texas law. If any part is held unenforceable, the rest remains in effect. It covers the visit date shown on this form.",
+      "<span class=\"neg\">I have read this agreement, I understand that I am giving up substantial rights, including the right to sue, and I sign it voluntarily.</span>"
+    ]
+  },
+  "attestations": {
+    "rules": "I have read these rules. I will follow them and every command of the RSO.",
+    "eligibility": "I am not prohibited by federal or Texas law from possessing a firearm or ammunition, and I am not impaired by alcohol, drugs or medication.",
+    "briefingQuestion": "Has your sponsoring member gone over the BRI Guest Safety Briefing with you?",
+    "briefingNo": "Please ask your sponsoring member to go over the BRI Guest Safety Briefing with you before you continue. Guests can't sign until they have been briefed."
+  },
+  "esignConsent": "By checking this box, I agree to use my electronic signature in place of a handwritten signature on paper. I may ask to sign a paper copy instead, and checking this box waives that right for this agreement. I may ask BRI in writing for a paper copy of this record at no charge, and no special hardware or software is needed to view it. I can withdraw this consent at any time by notifying BRI in writing, with no penalty."
+}
